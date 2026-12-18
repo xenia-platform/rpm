@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xenia dnf repository</title>
+<style>
+  body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; font: 16px/1.5 system-ui, sans-serif; color: #1f2328; }
+  pre { background: #f6f8fa; padding: 0.75rem 1rem; overflow-x: auto; }
+  code { font: 14px ui-monospace, monospace; }
+</style>
+<h1>Xenia dnf repository</h1>
+<p>The <code>xenia-server</code> package for Fedora and Enterprise Linux 10 (Rocky, Alma, RHEL), x86_64 and
+aarch64, signed by the key <code>28F8 6C70 0A47 533C 657E 0C94 231A 9B23 C84E CC44</code>, the APT repository's.
+To add it and install xenia:</p>
+<pre><code>sudo curl -fsSLo /etc/yum.repos.d/xenia.repo https://xenia-server.org/rpm/xenia.repo
+sudo dnf install xenia-server
+sudo systemctl enable --now xenia</code></pre>
+<p>dnf shows the key's fingerprint before it imports it: check it against the one above. Upgrades come with
+<code>dnf upgrade</code>. <a href="https://xenia-server.org/deployment/#packages">Deployment</a>
+says what the package sets up.</p>
+</html>

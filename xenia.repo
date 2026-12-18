@@ -1,0 +1,7 @@
+[xenia]
+name=Xenia
+baseurl=https://xenia-server.org/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://xenia-server.org/rpm/RPM-GPG-KEY-xenia
